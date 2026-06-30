@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi 👋, I'm Nusrat Jahan
 
-<!--
-**nusratjahanpopi/nusratjahanpopi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Software QA Engineer
 
-Here are some ideas to get you started:
+I am a Software QA Engineer with 4+ years of experience in Software Quality Assurance, specializing in manual testing, API testing, and Selenium automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Skills
+
+- Manual Testing
+- API Testing
+- Selenium WebDriver
+- Java
+- SQL
+- TestNG
+- Maven
+- Jira
+- ClickUp
+- Postman
+
+### 🔹 Professional Projects
+
+- Saafir Admin Portal
+- Water Management System
+- NSU Management System
+- Intercity & Multimodality Transportation System
+
+### 🔹 Currently Learning
+
+- Advanced Selenium Automation
+- CI/CD for Test Automation
+
+### 📫 Connect with Me
+
+- LinkedIn: www.linkedin.com/in/nusrat-jahan7
+- GitHub: github.com/nusratjahanpopi

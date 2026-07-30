@@ -32,6 +32,9 @@ I am a Software QA Engineer with 4+ years of experience in Software Quality Assu
 ## 📫 Connect with Me
 
 🌐 Portfolio: https://nusratjahanpopi.github.io/nusrat-portfolio/
+
 💼 LinkedIn: https://www.linkedin.com/in/nusrat-jahan7/
+
 💻 GitHub: https://github.com/nusratjahanpopi
+
 📧 Email: nusratjahan736821@gmail.com

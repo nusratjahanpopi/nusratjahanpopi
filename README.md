@@ -29,7 +29,9 @@ I am a Software QA Engineer with 4+ years of experience in Software Quality Assu
 - Advanced Selenium Automation
 - CI/CD for Test Automation
 
-### 📫 Connect with Me
+## 📫 Connect with Me
 
-- LinkedIn: www.linkedin.com/in/nusrat-jahan7
-- GitHub: github.com/nusratjahanpopi
+🌐 Portfolio: https://nusratjahanpopi.github.io/nusrat-portfolio/
+💼 LinkedIn: https://www.linkedin.com/in/nusrat-jahan7/
+💻 GitHub: https://github.com/nusratjahanpopi
+📧 Email: nusratjahan736821@gmail.com
